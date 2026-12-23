@@ -46,6 +46,12 @@ Data is encrypted while it travels between the game, our server and Google.
 
 RamRoad is not directed at children under 13.
 
-## Deleting your data, questions and changes
+## Deleting your data
 
-To have your player record deleted, or to ask about your data, write to the developer contact email shown on RamRoad's Google Play page. If this policy changes, the new version will be posted on this page with a new date.
+Tap **Delete my data** in the game's menu, then **Delete**. This immediately deletes your player record, including your items and ad reference numbers, from our server, and your name and player ID from your phone. The game then starts a new, empty player.
+
+Uninstalling the game removes the data on your phone but not the record on our server, so use the button first.
+
+## Questions and changes
+
+For questions about your data, write to the developer contact email shown on RamRoad's Google Play page. If this policy changes, the new version will be posted on this page with a new date.
